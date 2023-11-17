@@ -69,3 +69,29 @@ Wat ik nog extra zou kunnen doen is het converteren van de images naar een klein
 Bij het maken van mijn component heb ik op internet gekeken naar carrousels zonder javascript. Al gauw kwam ik een aantal videos tegen met het gebruik van scroll-snap. Ik heb dus mijn carrousel javascript vrij gebouwd. Dit is hoe mijn site eruit ziet zonder dat de javascript aan staat:
 
 <img src="https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/6740f223-f333-4f0b-b762-2f4ed36e0600" width=80%>
+
+
+# Dynamische data
+Ik heb mijn component gemaakt met data uit de headless CMS. Ik heb het volgende hiervoor gedaan
+
+## Utils
+Als eerst heb ik de utils bestand aangemaakt. Hiermee kan ik data halen doordat deze de verbinding opbouwt met de variabeles in de .env document.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/711705af-4d9c-4140-8901-e29588170f89)
+
+
+## page.server.js
+Hier query ik de data en geef ik deze mee wanneer deze request wordt.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/aa4b1517-5130-4160-a775-c4488794ec07)
+
+
+## Carrousel commponent
+Vervolgens gebruik ik de `export let data` code in de script waardoor ik de data kan gebruiken in het component.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/5fb25993-cb0f-427f-a334-907fc4ec719b)
+
+## +page.svelte
+Uiteindelijk import ik de carrousel en geef ik de data mee.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/02f13f89-7b52-40ad-9712-0a368d07cb20)
