@@ -8,3 +8,4 @@ Voor het maken van de carrousel ga ik gebruik maken van de scroll-snap property 
 Zo als te zien is op de afbeelding hierboven wordt de property door bijna alle browsers ondersteunt.
 
 ## Gebruik van scroll-snap
+Ik heb gebruik gemaakt van de scroll snap om de horizontale scrol een carrousel gevoel te geven. 
