@@ -22,4 +22,9 @@ Bij het testen van de accessability scoorde ik ook hoog maar kwam ik erachter da
 
 Dit heb ik na de test wel gedaan en heb opnieuw getest.
 
-![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/bc0fa51c-1a70-4fb1-a629-1afa7429102f)
+<img src="https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/bc0fa51c-1a70-4fb1-a629-1afa7429102f" width=80%>
+
+# No JS test
+Bij progressive enhancement hoort het kunnen blijven functioneren wanneer de javascript uit staat. Bij het testen heb ik niks zien verdwijnen en zag mijn site er als volgt uit
+
+<img src="https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/af185e0a-7d81-4929-9130-ae2cad9d245d" width=80%>
