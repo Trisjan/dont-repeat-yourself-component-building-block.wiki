@@ -63,6 +63,10 @@ Ik heb voor de performance van mijn website gebruik gemaakt van de lazy loading 
 <img src="{book.image.url}" alt="foto van {book.title}" loading="lazy">
 ```
 
+Daarnaast heb ik gebruik gemaakt van de high performance content API url in hygraph. Hiermee wil ik de latency zo laag mogelijk maken en ervoor zorgen dat de data zo snel mogelijk wordt opgehaald.
+
+![image](https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/1584b94a-99ae-4a9d-b083-8fc83b284f44)
+
 Wat ik nog extra zou kunnen doen is het converteren van de images naar een kleinere formaat of bestand. Momenteel heb ik geen idee hoe groot de afbeeldingen zijn maar ik zou ze kunnen uploaden als webp bestanden naar de headless CMS waardoor het inladen nog korter zou kunnen worden.
 
 # Progressive enhancement
