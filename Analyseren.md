@@ -27,7 +27,6 @@ Eigenschappen:
 - 18 Layout features
 
 # Welk component ga ik bouwen?
-## Trisjan
 Het component waar ik aan ga werken is de carrousel component. Eerst hadden wij een soortgallerij aan cards op onze website bij het overzicht van geleende boeken. Echter wilde de opdrachtgever dat dit allemaal op 1 lijn kwam te staan waar je doorheen kan scrollen. Dit kan in een component gebouwd worden omdat dit vaker op de website in verschillende pagina's gebruikt kan worden. Andere component zijn [hier](https://github.com/Trisjan/dont-repeat-yourself-component-library/wiki/Analyseren) te vinden.
 
 # Definition of Done
