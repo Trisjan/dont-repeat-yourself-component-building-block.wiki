@@ -15,7 +15,19 @@ Bij deze deeltaak ga ik gebruik maken van 4 fases:
 - Bouwfase
 - Testfase
 
+# Variabele fonts met Css opdracht
+Wij gebruiken de font Poppins en we hebben onze font geanalyseerd op de website [Wakamai Fondue](https://wakamaifondue.com/).
+
+Eigenschappen:
+- 155 KB
+- Geen variabele font
+- 41 Languages support
+- 471 Characters
+- 1059 Glyphs
+- 18 Layout features
+
 # Welk component ga ik bouwen?
+## Trisjan
 Het component waar ik aan ga werken is de carrousel component. Eerst hadden wij een soortgallerij aan cards op onze website bij het overzicht van geleende boeken. Echter wilde de opdrachtgever dat dit allemaal op 1 lijn kwam te staan waar je doorheen kan scrollen. Dit kan in een component gebouwd worden omdat dit vaker op de website in verschillende pagina's gebruikt kan worden. Andere component zijn [hier](https://github.com/Trisjan/dont-repeat-yourself-component-library/wiki/Analyseren) te vinden.
 
 # Definition of Done
