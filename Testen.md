@@ -34,7 +34,10 @@ Ik heb als usertest een test scenario geschreven en deze luidt als volgt: "Scrol
 
 ## Ivar
 Ivar heeft de test uitgevoerd en heeft de volgende issues gevonden:
-- 
+- Design is inconsistent
+- Ik kan er niet doorheen tabben
 
 ## Emona
 Emona heeft de test uitgevoerd en heeft de volgende issues gevonden:
+- Card design is inconsistent
+- Je kan niet goed erdoorheen scrollen met muis, touchpad wel
