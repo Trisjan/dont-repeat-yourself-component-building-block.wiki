@@ -28,3 +28,13 @@ Dit heb ik na de test wel gedaan en heb opnieuw getest.
 Bij progressive enhancement hoort het kunnen blijven functioneren wanneer de javascript uit staat. Bij het testen heb ik niks zien verdwijnen en zag mijn site er als volgt uit
 
 <img src="https://github.com/Trisjan/dont-repeat-yourself-component-building-block/assets/74552944/af185e0a-7d81-4929-9130-ae2cad9d245d" width=80%>
+
+# User test
+Ik heb als usertest een test scenario geschreven en deze luidt als volgt: "Scroll door de carrousel heen"
+
+## Ivar
+Ivar heeft de test uitgevoerd en heeft de volgende issues gevonden:
+- 
+
+## Emona
+Emona heeft de test uitgevoerd en heeft de volgende issues gevonden:
